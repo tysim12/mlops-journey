@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+.venv/
+
+# PyCharm IDE
+.idea/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# Misc
+.DS_Store

@@ -1,0 +1,1 @@
+print("Hello, World. Day 1 of my MLOps journey. Git and Python are installed.")
